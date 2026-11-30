@@ -10,3 +10,4 @@ Mere information om pluginet, herunder installation og opsætning, findes i <a h
 Finder du en fejl i pluginet, må du meget gerne rapportere denne i <a href="https://github.com/SDFIdk/Qgis-dataforsyningen/issues">issue tracker</a>.
 Har du forslag til forbedringer af pluginet, må du ligeledes meget gerne beskrive disse i <a href="https://github.com/SDFIdk/Qgis-dataforsyningen/issues">issue tracker</a>.
 
+b
